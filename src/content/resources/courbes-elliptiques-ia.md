@@ -1,7 +1,7 @@
 ---
 title: "Le chiffrement est-il en danger ? Enquête sur les courbes elliptiques"
 date: 2026-12-21
-video_url: "#"
+video_url: "https://youtu.be/x1rCN_p_Xq0"
 tags: ["Cryptographie", "Courbes elliptiques", "Post-quantique", "Chrome", "IA", "Cybersécurité"]
 ---
 
